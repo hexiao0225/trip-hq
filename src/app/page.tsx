@@ -62,7 +62,7 @@ function TripSwitcher({ active, who }: { active: Trip; who: string | null }) {
             >
               <span className="text-sm font-semibold">{trip.name}</span>
               <span className="text-xs text-muted">
-                {trip.id === CURRENT_TRIP.id ? "Current trip" : trip.summary}
+                {trip.id === CURRENT_TRIP.id ? "Upcoming trip" : trip.summary}
               </span>
             </Link>
           );

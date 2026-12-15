@@ -229,6 +229,27 @@ export const TRIPS: Trip[] = [
     ],
     milestones: [],
   },
+  {
+    id: "china",
+    name: "China",
+    summary: "China",
+    from: "2026-12-01",
+    timezone: "Asia/Shanghai",
+    currency: "CNY",
+    legs: [
+      {
+        id: "china",
+        label: "China",
+        place: "China",
+        timezone: "Asia/Shanghai",
+        start: null,
+        end: null,
+        travelers: ["xiao", "hanyang"],
+        accentClass: "border-l-orange-400",
+      },
+    ],
+    milestones: [],
+  },
 ];
 
 export const CURRENT_TRIP: Trip = TRIPS[TRIPS.length - 1];
