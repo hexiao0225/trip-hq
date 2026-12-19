@@ -25,10 +25,11 @@ export default async function proxy(request: NextRequest) {
 
 export const config = {
   /**
-   * Everything except Next internals, static assets, and the inbound-email
-   * webhook — that route authenticates with its own shared secret instead.
+   * Everything except Next internals, static assets, and two sets of routes
+   * that check their own credentials: the inbound-email webhook (a shared
+   * secret) and the iPhone app's API (a bearer token, see lib/app-api.ts).
    */
   matcher: [
-    "/((?!api/inbound|_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)",
+    "/((?!api/inbound|api/app/|_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)",
   ],
 };

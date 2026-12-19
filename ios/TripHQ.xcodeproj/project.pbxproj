@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		083EB12A8BFBDA4A38390223 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 10051437C12E74CF25135315 /* PrivacyInfo.xcprivacy */; };
+		13D112C6F2154F2FE75A9981 /* TimelineScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49008C3E370F7C501F34801 /* TimelineScreen.swift */; };
+		14741BC5A4D521534F24DC2E /* FlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C82C41334FC005EC8516D931 /* FlowTests.swift */; };
+		183F7DE6EAED89CC93A57853 /* ReviewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B0118E5407AF524B468E63 /* ReviewScreen.swift */; };
+		251CDFC48F2F0C99F0F568D0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5FF0D090C8C0C664A76BCC5 /* Assets.xcassets */; };
+		39D1B80CA3DD4829CB6528E1 /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C090D8F6AC32627CB00132 /* API.swift */; };
+		3BEDAE4D5BA8F40DCBABAB10 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFE6BFA1A9AB1D2C5CB3EC68 /* Store.swift */; };
+		417183E30D6BF33E5B0DEAFE /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975F4E63D8F854DC262AB9F9 /* Keychain.swift */; };
+		4B53B7C2C7CA5F72FAE3414E /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7915F2092AC0479A93E31C /* Model.swift */; };
+		4E13B65C871584F3B7B37754 /* SegmentForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3E6BC25C542EDAEF06E74FC /* SegmentForm.swift */; };
+		57EBE546425F65BF48584986 /* TripHQApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7D6175CFDD66C204687C23 /* TripHQApp.swift */; };
+		5DA68AF160F26133E159AF80 /* SegmentCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C012D311F539C0190DF185 /* SegmentCard.swift */; };
+		848AE17148D4B5809729A89C /* LoginScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE7D0C706FA251FF0CA9F3B /* LoginScreen.swift */; };
+		98FD3FF75BF39EDD0710B91A /* sample-data.sql in Resources */ = {isa = PBXBuildFile; fileRef = 031D6C878EB353D3D31FA2F7 /* sample-data.sql */; };
+		C2479A94A7BF2BD113D9D36E /* TripTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75E17A9C0018176B7769BE11 /* TripTime.swift */; };
+		EBEB12A7803376738BF4C4D9 /* SegmentScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90486C155416ECBE5E062D2 /* SegmentScreen.swift */; };
+		ED73AEA444DCED7E89FC3C4B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09B8443D276542893BB3931 /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		58220E051F148D62B6FC9555 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 01307ED3FC14EAF1DA38C4B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12A401C0AC3CAA5A18CA63FC;
+			remoteInfo = TripHQ;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		031D6C878EB353D3D31FA2F7 /* sample-data.sql */ = {isa = PBXFileReference; path = "sample-data.sql"; sourceTree = "<group>"; };
+		05E94F9C713C498C7D04CD01 /* TripHQ.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TripHQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		10051437C12E74CF25135315 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		20B0118E5407AF524B468E63 /* ReviewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewScreen.swift; sourceTree = "<group>"; };
+		75BDBFCC2E5E227AC94D13CF /* TripHQUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TripHQUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		75E17A9C0018176B7769BE11 /* TripTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTime.swift; sourceTree = "<group>"; };
+		975F4E63D8F854DC262AB9F9 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		9CE7D0C706FA251FF0CA9F3B /* LoginScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginScreen.swift; sourceTree = "<group>"; };
+		9F7915F2092AC0479A93E31C /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		A3E6BC25C542EDAEF06E74FC /* SegmentForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentForm.swift; sourceTree = "<group>"; };
+		A5FF0D090C8C0C664A76BCC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A90486C155416ECBE5E062D2 /* SegmentScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentScreen.swift; sourceTree = "<group>"; };
+		B2C012D311F539C0190DF185 /* SegmentCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentCard.swift; sourceTree = "<group>"; };
+		B411CEFDAD350DD06B969409 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C82C41334FC005EC8516D931 /* FlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowTests.swift; sourceTree = "<group>"; };
+		D09B8443D276542893BB3931 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D49008C3E370F7C501F34801 /* TimelineScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineScreen.swift; sourceTree = "<group>"; };
+		E8C090D8F6AC32627CB00132 /* API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
+		EB7D6175CFDD66C204687C23 /* TripHQApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripHQApp.swift; sourceTree = "<group>"; };
+		EFE6BFA1A9AB1D2C5CB3EC68 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1B33825893E126C5057BF3E2 /* TripHQUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C82C41334FC005EC8516D931 /* FlowTests.swift */,
+				031D6C878EB353D3D31FA2F7 /* sample-data.sql */,
+			);
+			path = TripHQUITests;
+			sourceTree = "<group>";
+		};
+		4041BD911D2179615F18D477 = {
+			isa = PBXGroup;
+			children = (
+				70CF419F1E5394E9BEEAA873 /* TripHQ */,
+				1B33825893E126C5057BF3E2 /* TripHQUITests */,
+				D5237930CFC5A1FABA9427C5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		68D42B0FD20AED16AA6AECF8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A5FF0D090C8C0C664A76BCC5 /* Assets.xcassets */,
+				10051437C12E74CF25135315 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		70CF419F1E5394E9BEEAA873 /* TripHQ */ = {
+			isa = PBXGroup;
+			children = (
+				E8C090D8F6AC32627CB00132 /* API.swift */,
+				B411CEFDAD350DD06B969409 /* Info.plist */,
+				975F4E63D8F854DC262AB9F9 /* Keychain.swift */,
+				9F7915F2092AC0479A93E31C /* Model.swift */,
+				EFE6BFA1A9AB1D2C5CB3EC68 /* Store.swift */,
+				D09B8443D276542893BB3931 /* Theme.swift */,
+				EB7D6175CFDD66C204687C23 /* TripHQApp.swift */,
+				75E17A9C0018176B7769BE11 /* TripTime.swift */,
+				68D42B0FD20AED16AA6AECF8 /* Resources */,
+				BAD9E2E8A134982D1F7FE37F /* Views */,
+			);
+			path = TripHQ;
+			sourceTree = "<group>";
+		};
+		BAD9E2E8A134982D1F7FE37F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9CE7D0C706FA251FF0CA9F3B /* LoginScreen.swift */,
+				20B0118E5407AF524B468E63 /* ReviewScreen.swift */,
+				B2C012D311F539C0190DF185 /* SegmentCard.swift */,
+				A3E6BC25C542EDAEF06E74FC /* SegmentForm.swift */,
+				A90486C155416ECBE5E062D2 /* SegmentScreen.swift */,
+				D49008C3E370F7C501F34801 /* TimelineScreen.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D5237930CFC5A1FABA9427C5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				05E94F9C713C498C7D04CD01 /* TripHQ.app */,
+				75BDBFCC2E5E227AC94D13CF /* TripHQUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12A401C0AC3CAA5A18CA63FC /* TripHQ */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7726D707E512F3E5F05CBE9A /* Build configuration list for PBXNativeTarget "TripHQ" */;
+			buildPhases = (
+				C897EA44EA02C0EC2B6F64F6 /* Sources */,
+				FC013DD73D4DBE353901BD6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TripHQ;
+			packageProductDependencies = (
+			);
+			productName = TripHQ;
+			productReference = 05E94F9C713C498C7D04CD01 /* TripHQ.app */;
+			productType = "com.apple.product-type.application";
+		};
+		32D36CF53066DEC061CBC3AC /* TripHQUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9FA7F0EF019AB3A818631D02 /* Build configuration list for PBXNativeTarget "TripHQUITests" */;
+			buildPhases = (
+				57CE5AC148CF413247D5C49C /* Sources */,
+				68CC075B29F917FE519BE3A8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				382656CA79080E6A71FC3180 /* PBXTargetDependency */,
+			);
+			name = TripHQUITests;
+			packageProductDependencies = (
+			);
+			productName = TripHQUITests;
+			productReference = 75BDBFCC2E5E227AC94D13CF /* TripHQUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		01307ED3FC14EAF1DA38C4B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					12A401C0AC3CAA5A18CA63FC = {
+						DevelopmentTeam = CK66Q4VFAV;
+						ProvisioningStyle = Automatic;
+					};
+					32D36CF53066DEC061CBC3AC = {
+						DevelopmentTeam = CK66Q4VFAV;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 12A401C0AC3CAA5A18CA63FC;
+					};
+				};
+			};
+			buildConfigurationList = 0F1E86835DF2AB0444FCDB1F /* Build configuration list for PBXProject "TripHQ" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4041BD911D2179615F18D477;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D5237930CFC5A1FABA9427C5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				12A401C0AC3CAA5A18CA63FC /* TripHQ */,
+				32D36CF53066DEC061CBC3AC /* TripHQUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		68CC075B29F917FE519BE3A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98FD3FF75BF39EDD0710B91A /* sample-data.sql in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FC013DD73D4DBE353901BD6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				251CDFC48F2F0C99F0F568D0 /* Assets.xcassets in Resources */,
+				083EB12A8BFBDA4A38390223 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57CE5AC148CF413247D5C49C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14741BC5A4D521534F24DC2E /* FlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C897EA44EA02C0EC2B6F64F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39D1B80CA3DD4829CB6528E1 /* API.swift in Sources */,
+				417183E30D6BF33E5B0DEAFE /* Keychain.swift in Sources */,
+				848AE17148D4B5809729A89C /* LoginScreen.swift in Sources */,
+				4B53B7C2C7CA5F72FAE3414E /* Model.swift in Sources */,
+				183F7DE6EAED89CC93A57853 /* ReviewScreen.swift in Sources */,
+				5DA68AF160F26133E159AF80 /* SegmentCard.swift in Sources */,
+				4E13B65C871584F3B7B37754 /* SegmentForm.swift in Sources */,
+				EBEB12A7803376738BF4C4D9 /* SegmentScreen.swift in Sources */,
+				3BEDAE4D5BA8F40DCBABAB10 /* Store.swift in Sources */,
+				ED73AEA444DCED7E89FC3C4B /* Theme.swift in Sources */,
+				13D112C6F2154F2FE75A9981 /* TimelineScreen.swift in Sources */,
+				57EBE546425F65BF48584986 /* TripHQApp.swift in Sources */,
+				C2479A94A7BF2BD113D9D36E /* TripTime.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		382656CA79080E6A71FC3180 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12A401C0AC3CAA5A18CA63FC /* TripHQ */;
+			targetProxy = 58220E051F148D62B6FC9555 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1F17CE77637622FF6FD6A1E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = CK66Q4VFAV;
+				INFOPLIST_FILE = TripHQ/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.xiaohe.triphq;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4213D8623492E366AE80F5FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = CK66Q4VFAV;
+				INFOPLIST_FILE = TripHQ/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.xiaohe.triphq;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7686BDC332E3A64E2DDFB981 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A53462292497F4FB32304FD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = CK66Q4VFAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.xiaohe.triphq.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TripHQ;
+			};
+			name = Debug;
+		};
+		AE73997490A5DF2195EBE646 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B6EAF0D17C460FEC21ED6F4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = CK66Q4VFAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.xiaohe.triphq.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TripHQ;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F1E86835DF2AB0444FCDB1F /* Build configuration list for PBXProject "TripHQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE73997490A5DF2195EBE646 /* Debug */,
+				7686BDC332E3A64E2DDFB981 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7726D707E512F3E5F05CBE9A /* Build configuration list for PBXNativeTarget "TripHQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F17CE77637622FF6FD6A1E7 /* Debug */,
+				4213D8623492E366AE80F5FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9FA7F0EF019AB3A818631D02 /* Build configuration list for PBXNativeTarget "TripHQUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A53462292497F4FB32304FD6 /* Debug */,
+				B6EAF0D17C460FEC21ED6F4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 01307ED3FC14EAF1DA38C4B6 /* Project object */;
+}

@@ -11,12 +11,10 @@ import {
   checkPasscode,
   createSessionToken,
 } from "@/lib/auth";
-import { EVERYONE_IDS } from "@/lib/config";
 import { getDb } from "@/lib/db";
 import { segments } from "@/lib/db/schema";
 import { processEmail } from "@/lib/ingest";
-import { KIND_IDS } from "@/lib/kinds";
-import { localInputToDate } from "@/lib/time";
+import { toSegmentValues } from "@/lib/segment-input";
 
 export interface FormState {
   error?: string;
@@ -58,13 +56,6 @@ export async function logout() {
   redirect("/login");
 }
 
-function readTravelers(formData: FormData): string[] {
-  return formData
-    .getAll("travelers")
-    .map(String)
-    .filter((id) => EVERYONE_IDS.includes(id));
-}
-
 function optional(formData: FormData, key: string): string | null {
   const value = String(formData.get(key) ?? "").trim();
   return value ? value : null;
@@ -76,49 +67,30 @@ export async function saveSegment(
 ): Promise<FormState> {
   const id = optional(formData, "id");
 
-  const kind = String(formData.get("kind") ?? "");
-  if (!KIND_IDS.includes(kind)) return { error: "Pick a valid type." };
-
-  const title = String(formData.get("title") ?? "").trim();
-  if (!title) return { error: "Give it a title." };
-
-  const startTz = String(formData.get("startTz") ?? "UTC");
-  const endTzRaw = String(formData.get("endTz") ?? "").trim();
-  const endTz = endTzRaw || startTz;
-
-  const startAt = localInputToDate(optional(formData, "startLocal"), startTz);
-  const endAt = localInputToDate(optional(formData, "endLocal"), endTz);
-
-  if (startAt && endAt && endAt.getTime() < startAt.getTime()) {
-    return { error: "The end time is before the start time." };
-  }
-
-  const travelers = readTravelers(formData);
-  if (travelers.length === 0) return { error: "Pick at least one traveler." };
-
-  const values = {
-    kind,
-    title,
+  const result = toSegmentValues({
+    kind: String(formData.get("kind") ?? ""),
+    title: String(formData.get("title") ?? ""),
     vendor: optional(formData, "vendor"),
     confirmation: optional(formData, "confirmation"),
-    startAt,
-    startTz,
-    endAt,
-    endTz: endAt ? endTz : null,
+    startLocal: optional(formData, "startLocal"),
+    startTz: String(formData.get("startTz") ?? "UTC"),
+    endLocal: optional(formData, "endLocal"),
+    endTz: optional(formData, "endTz"),
     fromLabel: optional(formData, "fromLabel"),
     toLabel: optional(formData, "toLabel"),
     fromCity: optional(formData, "fromCity"),
     toCity: optional(formData, "toCity"),
     address: optional(formData, "address"),
-    travelers,
+    travelers: formData.getAll("travelers").map(String),
     leg: optional(formData, "leg"),
     status: String(formData.get("status") ?? "confirmed"),
     costAmount: optional(formData, "costAmount"),
     costCurrency: optional(formData, "costCurrency"),
     notes: optional(formData, "notes"),
     link: optional(formData, "link"),
-    updatedAt: new Date(),
-  };
+  });
+  if (result.error !== undefined) return { error: result.error };
+  const { values } = result;
 
   if (id) {
     await getDb().update(segments).set(values).where(eq(segments.id, id));
