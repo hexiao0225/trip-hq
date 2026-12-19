@@ -249,6 +249,10 @@ trip on their own. Leg ids must be unique across all trips — a leg names its
 trip. No database change is needed.
 - **The sign-in question.**
 
+## iPhone app
+
+There is a native app in [`ios/`](ios/README.md), shared privately through TestFlight.
+
 ## Scripts
 
 | Command | |
